@@ -1,50 +1,58 @@
 [
   {
     "content": "Get premium design guidelines from design_agent",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Source iPhone product images for catalog",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Install backend dependencies (motor, pydantic)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Install frontend dependencies (R3F, drei, framer-motion, gsap)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build backend - Product model, seed data, CRUD with filters",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build frontend - Layout/Header/Footer/Mobile menu/Floating WhatsApp",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build Home page (Hero 3D, Scroll experience, Benefits, Stats, Video, Testimonials, FAQ)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build Catalog page with filters and search",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build Product Detail page",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build Comparator, Financing, Warranty, Contact pages",
-    "status": "pending"
+    "status": "completed"
+  },
+  {
+    "content": "Fix R3F + visual-edits babel plugin compatibility issue",
+    "status": "completed"
+  },
+  {
+    "content": "Fix broken Unsplash image URLs",
+    "status": "completed"
   },
   {
     "content": "Phase 2: All user stories covered in Development",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: End to End Testing using Testing Agent",
-    "status": "pending"
+    "status": "in_progress"
   }
 ]
