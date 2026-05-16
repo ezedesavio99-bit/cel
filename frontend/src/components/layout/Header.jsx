@@ -49,7 +49,7 @@ export const Header = () => {
               <NavLink
                 key={item.to}
                 to={item.to}
-                data-testid={`nav-link-${item.to.replace('/', '') || 'home'}`}
+                data-testid={`nav-link-${item.testKey}`}
                 className={({ isActive }) =>
                   `px-3.5 py-2 rounded-xl text-sm font-medium transition-colors duration-200 ${
                     isActive
@@ -117,7 +117,7 @@ export const Header = () => {
                       to={item.to}
                       onClick={() => setOpen(false)}
                       end={item.to === '/'}
-                      data-testid={`mobile-nav-link-${item.to.replace('/', '') || 'home'}`}
+                      data-testid={`mobile-nav-link-${item.testKey}`}
                       className={({ isActive }) =>
                         `block px-4 py-3.5 rounded-xl text-base font-medium transition-colors ${
                           isActive ? 'text-white bg-white/[0.08]' : 'text-white/80 hover:bg-white/[0.05]'

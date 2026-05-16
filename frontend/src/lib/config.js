@@ -18,10 +18,10 @@ export const BUSINESS = {
 };
 
 export const NAV = [
-  { to: '/', label: 'Inicio' },
-  { to: '/catalogo', label: 'Catálogo' },
-  { to: '/comparador', label: 'Comparador' },
-  { to: '/financiacion', label: 'Financiación' },
-  { to: '/garantia', label: 'Garantía' },
-  { to: '/contacto', label: 'Contacto' },
+  { to: '/', label: 'Inicio', testKey: 'inicio' },
+  { to: '/catalogo', label: 'Catálogo', testKey: 'catalogo' },
+  { to: '/comparador', label: 'Comparador', testKey: 'comparador' },
+  { to: '/financiacion', label: 'Financiación', testKey: 'financiacion' },
+  { to: '/garantia', label: 'Garantía', testKey: 'garantia' },
+  { to: '/contacto', label: 'Contacto', testKey: 'contacto' },
 ];
